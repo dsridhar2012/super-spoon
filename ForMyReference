@@ -1,0 +1,11 @@
+1.Create a user friendly and nice looking UI page which is easy to navigate
+2.This page should have a header with the title "My Portfolio"
+3.Add a navigation bar with links to "Future update1", "Future Update2", "Future Update 3"
+4.Give provision to enter my stock details like stock name, quantity, purchase price
+5.Stock Name should be a dropdown with all stock options available in the market ( keep it in a separate file and import it here)
+6.It should show each stock either in green amber or red based on how its performing in market today
+7.It should show how this stock is performing when compared to other stocks in the portfolio and should give a Rank number against each stock
+8.It should fetch live data from a stock market API to show real time performance
+9.also on the right hand side in a small window show today's top gainers and losers in the market
+10.In another window below show best mutual funds with high star ratings
+9.Add a footer with your contact information and social media links

@@ -1,5 +1,7 @@
-1.Create a user friendly and nice looking UI page which is easy to navigate
+super-spoon
+1.Create a user friendly, nice-looking, simple&best color-coded page which is easy to navigate
 2.This page should have a header with the title "My Portfolio"
+3.Gets stock data from sources: "screener.in" or "NSE or yfinanceAPI  randomly and if its not getting data from any one of them will automatically get data from another sourceto show stock performance and other details
 3.Add a navigation bar with links to "Future update1", "Future Update2", "Future Update 3"
 4.Give provision to enter my stock details like stock name, quantity, purchase price
 5.Stock Name should be a dropdown with all stock options available in the market ( keep it in a separate file and import it here)
@@ -8,4 +10,21 @@
 8.It should fetch live data from a stock market API to show real time performance
 9.also on the right hand side in a small window show today's top gainers and losers in the market
 10.In another window below show best mutual funds with high star ratings
-9.Add a footer with your contact information and social media links
+11.UI code should be in modules for better readability and maintenance and should use modern frameworks like React or Vue.js
+12.Ensure the page is responsive and works well on both desktop and mobile devices
+13.Use charts and graphs to visually represent stock performance and portfolio distribution
+14.Include a search functionality to quickly find specific stocks in the portfolio
+15.Add a section for news
+16.Include a dark mode toggle for better user experience
+17.Ensure proper error handling for API calls and user inputs
+18.keep provision to add user authentication to save and retrieve portfolio data securely. this module should be able to be attched later
+19.the code should be divided in modules in such a way that each functionality is in separate file for better readability and maintenance and enhancements should be easy
+20.Use state management libraries like Redux or Vuex for managing application state
+21 It should run from my local system without any hosting
+22.It should be able to be hosted in any other machine or server easily and others should not able to copy or reinstall without permission
+23 User data should be stored locally in encrypted format for security
+24.Include tooltips and help sections for better user guidance
+25.Add animations and transitions for a smoother user experience
+26.Include a loading spinner or skeleton screens while data is being fetched
+27.Provide an option to export portfolio data in CSV or PDF format
+99.Add a footer with your contact information and social media links. it should be easily updated without touching code
